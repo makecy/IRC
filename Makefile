@@ -1,4 +1,4 @@
-NAMe = IRC
+NAME = IRC
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 SRCDIR = src
@@ -6,7 +6,8 @@ INCDIR = include
 OBJDIR = obj
 
 SOURCES =	main.cpp \
-			Server.cpp 
+			Server.cpp \
+			Client.cpp
 
 OBJECTS = $(SOURCES:%.cpp=$(OBJDIR)/%.o)
 SRCFILES = $(addprefix $(SRCDIR)/, $(SOURCES))

@@ -9,8 +9,11 @@
 #include <sys/socket.h>
 #include <fcntl.h>
 #include <iostream>
-#include "Client.hpp"
 #include <unistd.h>
+#include <netinet/in.h>
+
+#include "Client.hpp"
+
 
 class Server {
 
@@ -19,6 +22,7 @@ class Server {
         int _port;
         std::string _password;
         std::vector<struct pollfd> _poll_fds;
+        std::vector<Client*> _clients;
 
         void setupSocket();
         void setupServer();
